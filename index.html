@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dhruv Baisla - Ultra High-Tech 3D Portfolio. Co-Founder & Core Developer at Kritivex Technologies. Hollywood VFX Experience." />
+    <title>DHRUV BAISLA | EXTREME 3D PORTFOLIO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- FULL SCREEN THREE.JS -->
+    <canvas id="three-canvas"></canvas>
+    <!-- LIGHTNING OVERLAY -->
+    <canvas id="lightning-canvas"></canvas>
+    <!-- MATRIX CODE RAIN -->
+    <canvas id="code-rain"></canvas>
+
+    <!-- SCROLL CONTENT -->
+    <div class="scroll-container">
+
+      <!-- HERO -->
+      <section class="section hero-section" data-section="hero">
+        <div class="hero-inner">
+          <div class="scan-line"></div>
+          <div class="hud-corner top-left"></div>
+          <div class="hud-corner top-right"></div>
+          <div class="hud-corner bottom-left"></div>
+          <div class="hud-corner bottom-right"></div>
+
+          <div class="hero-badge thunder-text">
+            <span data-text="[ SYSTEM ONLINE ]">[ SYSTEM ONLINE ]</span>
+          </div>
+          <h1 class="mega-title">
+            <span class="thunder-text" data-text="DHRUV">DHRUV</span>
+            <span class="thunder-text neon-blue" data-text="BAISLA">BAISLA</span>
+          </h1>
+          <div class="title-underline"></div>
+          <h2 class="subtitle">
+            CO-FOUNDER & CORE DEVELOPER
+            <span class="electric-bracket">&#x27E8;</span>
+            <a href="https://info.kritivex.in" target="_blank" class="company-glow">KRITIVEX</a>
+            <span class="electric-bracket">&#x27E9;</span>
+          </h2>
+          <div class="terminal-block">
+            <span class="prompt">&gt;</span> <span class="typing-text" id="typing-hero"></span><span class="cursor">|</span>
+          </div>
+          <div class="hero-cta">
+            <a href="#about" class="cyber-btn">
+              <span class="btn-glitch" data-text="ENTER MATRIX">ENTER MATRIX</span>
+              <i class="fa-solid fa-bolt"></i>
+            </a>
+          </div>
+          <div class="scroll-indicator">
+            <div class="mouse-icon">
+              <div class="mouse-wheel"></div>
+            </div>
+            <span>SCROLL TO EXPLORE</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section about-section" id="about" data-section="about">
+        <div class="section-inner">
+          <div class="section-tag thunder-text" data-text="01 // IDENTITY">01 // IDENTITY</div>
+          <h2 class="section-title">
+            <span class="thunder-text" data-text="ABOUT">ABOUT</span>
+            <span class="thunder-text neon-blue" data-text="_ME">_ME</span>
+          </h2>
+          <div class="about-grid">
+            <div class="about-card glass-card reveal-left">
+              <div class="card-header">
+                <i class="fa-solid fa-fingerprint card-icon"></i>
+                <h3>NEURAL PROFILE</h3>
+              </div>
+              <p>B.Tech CSE (AI Specialization) at Lingayas Vidyapeeth University. Expected Graduation: 2028. Passionate about Python, AI automation, and clean backend architecture.</p>
+            </div>
+            <div class="about-card glass-card reveal-right">
+              <div class="card-header">
+                <i class="fa-solid fa-atom card-icon"></i>
+                <h3>MISSION CORE</h3>
+              </div>
+              <p>Co-Founder & Core Developer at Kritivex Technologies — building smart AI tools, scalable web frameworks, and modern applications including Eduvex, an AI education platform.</p>
+            </div>
+            <div class="about-card glass-card full-width reveal-up">
+              <div class="card-header">
+                <i class="fa-solid fa-trophy card-icon"></i>
+                <h3>BATTLE ACHIEVEMENTS</h3>
+              </div>
+              <div class="achievements-row">
+                <div class="achievement">
+                  <span class="achieve-number">2x</span>
+                  <span class="achieve-label">1st Position — Tech Competitions</span>
+                </div>
+                <div class="achievement">
+                  <span class="achieve-number">HEAD</span>
+                  <span class="achieve-label">Registration Committee — College Fests</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section skills-section" id="skills" data-section="skills">
+        <div class="section-inner">
+          <div class="section-tag thunder-text" data-text="02 // ARSENAL">02 // ARSENAL</div>
+          <h2 class="section-title">
+            <span class="thunder-text" data-text="TECH">TECH</span>
+            <span class="thunder-text neon-blue" data-text="_ARSENAL">_ARSENAL</span>
+          </h2>
+          <div class="skills-hex-grid">
+            <div class="hex-skill glass-card reveal-up" data-delay="0">
+              <i class="fa-brands fa-python hex-icon"></i>
+              <span>Python</span>
+              <div class="hex-glow"></div>
+            </div>
+            <div class="hex-skill glass-card reveal-up" data-delay="0.1">
+              <i class="fa-solid fa-c hex-icon"></i>
+              <span>C / C++</span>
+              <div class="hex-glow"></div>
+            </div>
+            <div class="hex-skill glass-card reveal-up" data-delay="0.2">
+              <i class="fa-solid fa-database hex-icon"></i>
+              <span>SQL</span>
+              <div class="hex-glow"></div>
+            </div>
+            <div class="hex-skill glass-card reveal-up" data-delay="0.3">
+              <i class="fa-solid fa-brain hex-icon"></i>
+              <span>AI / ML</span>
+              <div class="hex-glow"></div>
+            </div>
+            <div class="hex-skill glass-card reveal-up" data-delay="0.4">
+              <i class="fa-solid fa-robot hex-icon"></i>
+              <span>Prompt Eng.</span>
+              <div class="hex-glow"></div>
+            </div>
+            <div class="hex-skill glass-card reveal-up" data-delay="0.5">
+              <i class="fa-brands fa-git-alt hex-icon"></i>
+              <span>Git / GitHub</span>
+              <div class="hex-glow"></div>
+            </div>
+            <div class="hex-skill glass-card reveal-up" data-delay="0.6">
+              <i class="fa-solid fa-microchip hex-icon"></i>
+              <span>LLM APIs</span>
+              <div class="hex-glow"></div>
+            </div>
+            <div class="hex-skill glass-card reveal-up" data-delay="0.7">
+              <i class="fa-solid fa-cloud hex-icon"></i>
+              <span>Cloud Deploy</span>
+              <div class="hex-glow"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section projects-section" id="projects" data-section="projects">
+        <div class="section-inner">
+          <div class="section-tag thunder-text" data-text="03 // OPERATIONS">03 // OPERATIONS</div>
+          <h2 class="section-title">
+            <span class="thunder-text" data-text="PROJECT">PROJECT</span>
+            <span class="thunder-text neon-blue" data-text="_LOG">_LOG</span>
+          </h2>
+          <div class="projects-timeline">
+            <div class="project-node glass-card reveal-left">
+              <div class="node-line"></div>
+              <div class="node-dot"><i class="fa-solid fa-bolt"></i></div>
+              <div class="project-inner">
+                <div class="project-badge">STARTUP</div>
+                <h3 class="thunder-text" data-text="KRITIVEX TECHNOLOGIES">KRITIVEX TECHNOLOGIES</h3>
+                <p class="project-role"><i class="fa-solid fa-crown"></i> Co-Founder & Core Developer</p>
+                <p>Built and deployed functional website and platform infrastructure. Implemented clean code practices for web requests, domain mapping, seamless user navigation. Optimized backend logic and front-end scaling.</p>
+                <div class="tech-tags">
+                  <span>Web Platforms</span><span>Backend</span><span>AI Tools</span><span>Eduvex</span>
+                </div>
+                <a href="https://info.kritivex.in" target="_blank" class="cyber-btn small">
+                  <span class="btn-glitch" data-text="ACCESS">ACCESS</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-node glass-card reveal-right">
+              <div class="node-line"></div>
+              <div class="node-dot"><i class="fa-solid fa-bolt"></i></div>
+              <div class="project-inner">
+                <div class="project-badge">ARTIFICIAL INTELLIGENCE</div>
+                <h3 class="thunder-text" data-text="AI VIRTUAL ASSISTANT">AI VIRTUAL ASSISTANT</h3>
+                <p class="project-role"><i class="fa-solid fa-terminal"></i> Lead Developer</p>
+                <p>Developed intelligent virtual assistant using Python to automate day-to-day productivity and computational workflows. Applied custom prompt engineering to optimize LLM outputs with high context accuracy. Integrated API frameworks.</p>
+                <div class="tech-tags">
+                  <span>Python</span><span>LLM</span><span>API</span><span>Automation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section class="section certs-section" id="certs" data-section="certs">
+        <div class="section-inner">
+          <div class="section-tag thunder-text" data-text="04 // VERIFIED">04 // VERIFIED</div>
+          <h2 class="section-title">
+            <span class="thunder-text" data-text="CERT">CERT</span>
+            <span class="thunder-text neon-blue" data-text="_VAULT">_VAULT</span>
+          </h2>
+          <div class="certs-grid">
+            <div class="cert-card glass-card reveal-up" data-delay="0">
+              <div class="cert-logo"><i class="fa-solid fa-shield-halved"></i></div>
+              <h4>Cisco Technical</h4>
+              <p>CISCO</p>
+            </div>
+            <div class="cert-card glass-card reveal-up" data-delay="0.1">
+              <div class="cert-logo"><i class="fa-solid fa-code"></i></div>
+              <h4>Problem Solving & Coding</h4>
+              <p>HackerRank</p>
+            </div>
+            <div class="cert-card glass-card reveal-up" data-delay="0.2">
+              <div class="cert-logo"><i class="fa-solid fa-file-excel"></i></div>
+              <h4>Excel with AI Automation</h4>
+              <p>Specialized</p>
+            </div>
+            <div class="cert-card glass-card reveal-up" data-delay="0.3">
+              <div class="cert-logo"><i class="fa-solid fa-building"></i></div>
+              <h4>Professional Learning</h4>
+              <p>IBM</p>
+            </div>
+            <div class="cert-card glass-card reveal-up" data-delay="0.4">
+              <div class="cert-logo"><i class="fa-solid fa-graduation-cap"></i></div>
+              <h4>HP LIFE Completion</h4>
+              <p>HP</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact-section" id="contact" data-section="contact">
+        <div class="section-inner">
+          <div class="section-tag thunder-text" data-text="05 // UPLINK">05 // UPLINK</div>
+          <h2 class="section-title">
+            <span class="thunder-text" data-text="COMM">COMM</span>
+            <span class="thunder-text neon-blue" data-text="_LINK">_LINK</span>
+          </h2>
+          <p class="contact-desc">ESTABLISH CONNECTION. LET'S BUILD THE FUTURE TOGETHER.</p>
+          <div class="contact-nodes">
+            <a href="tel:+918708305132" class="contact-node glass-card reveal-up" data-delay="0">
+              <i class="fa-solid fa-phone"></i>
+              <h4>CALL</h4>
+              <span>+91 8708305132</span>
+            </a>
+            <a href="mailto:dhruvbaisla05@gmail.com" class="contact-node glass-card reveal-up" data-delay="0.1">
+              <i class="fa-solid fa-envelope"></i>
+              <h4>MAIL</h4>
+              <span>dhruvbaisla05@gmail.com</span>
+            </a>
+            <a href="https://linkedin.com/in/dhruv-baisla" target="_blank" class="contact-node glass-card reveal-up" data-delay="0.2">
+              <i class="fa-brands fa-linkedin"></i>
+              <h4>LINKEDIN</h4>
+              <span>in/dhruv-baisla</span>
+            </a>
+            <a href="https://info.kritivex.in" target="_blank" class="contact-node glass-card reveal-up" data-delay="0.3">
+              <i class="fa-solid fa-globe"></i>
+              <h4>KRITIVEX</h4>
+              <span>info.kritivex.in</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="section footer-section">
+        <div class="footer-inner">
+          <div class="footer-logo thunder-text" data-text="DB_">DB_</div>
+          <p>&copy; 2026 DHRUV BAISLA — ALL SYSTEMS RESERVED</p>
+        </div>
+      </footer>
+
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
